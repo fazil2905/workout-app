@@ -30,17 +30,22 @@ Nginx acts as a reverse proxy and forwards traffic to the Flask container.
 ---
 
 ## Project Structure
+## Project Structure
 
+```
 workout-app/
-├── app.py
-├── Dockerfile
-├── requirements.txt
-├── templates/
-│   └── index.html
+├── app/
+│   ├── app.py
+│   ├── requirements.txt
+│   ├── templates/
+│   └── Dockerfile
 ├── nginx/
-│   ├── Dockerfile
-│   └── default.conf
+│   ├── default.conf
+│   └── Dockerfile
+├── docker-compose.yml
+├── README.md
 └── .gitignore
+```
 
 ---
 
